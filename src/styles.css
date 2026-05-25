@@ -1,1 +1,65 @@
-/* You can add global styles to this file, and also import other style files */
+@import "bootstrap/dist/css/bootstrap.min.css";
+@import "bootstrap-icons/font/bootstrap-icons.css";
+
+:root {
+  --bg-color: #e0f2fe; /* Celeste pastel brillante */
+  --card-bg: #ffffff;
+  --text-color: #1e3a8a; /* Azul marino oscuro para contraste */
+  --accent-color: #3b82f6; /* Azul brillante */
+  --shadow-color: rgba(0, 0, 0, 0.12);
+  --shadow-strong: 0 20px 40px rgba(0, 0, 0, 0.1), 0 5px 15px rgba(0, 0, 0, 0.05);
+}
+
+[data-theme='dark'] {
+  --bg-color: #2e1065; /* Púrpura profundo */
+  --card-bg: #4c1d95; /* Púrpura medio */
+  --text-color: #fdf2f8; /* Rosa muy pálido */
+  --accent-color: #ec4899; /* Rosa brillante */
+  --shadow-color: rgba(0, 0, 0, 0.5);
+  --shadow-strong: 0 20px 40px rgba(0, 0, 0, 0.6), 0 5px 15px rgba(0, 0, 0, 0.4);
+}
+
+body {
+  background-color: var(--bg-color);
+  font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  color: var(--text-color);
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.container {
+  max-width: 1200px;
+}
+
+/* Efecto 3D Potenciado - Soft UI / Neumorphism */
+.aesthetic-card {
+  background: var(--card-bg);
+  border: none;
+  border-radius: 28px;
+  box-shadow: var(--shadow-strong);
+  transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.aesthetic-card:hover {
+  transform: translateY(-8px) scale(1.01);
+  box-shadow: 0 30px 60px rgba(0, 0, 0, 0.2);
+}
+
+.btn-pastel {
+  border-radius: 15px;
+  padding: 10px 20px;
+  font-weight: 600;
+  transition: all 0.2s;
+  border: none;
+}
+
+.btn-primary-pastel {
+  background-color: var(--accent-color);
+  color: white;
+}
+
+.btn-primary-pastel:hover {
+  filter: brightness(1.1);
+  transform: scale(1.05);
+}
+

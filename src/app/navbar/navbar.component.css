@@ -1,0 +1,32 @@
+.navbar {
+  background-color: var(--card-bg) !important;
+  box-shadow: 0 4px 15px var(--shadow-color);
+  padding: 1rem 2rem;
+  border-radius: 0 0 20px 20px;
+  transition: background-color 0.3s ease;
+}
+
+.navbar-brand {
+  color: var(--accent-color) !important;
+  font-weight: 800;
+  font-size: 1.5rem;
+  letter-spacing: -1px;
+}
+
+.nav-link {
+  color: var(--text-color) !important;
+  font-weight: 500;
+  margin: 0 10px;
+  transition: color 0.3s ease;
+}
+
+.nav-link:hover {
+  color: var(--accent-color) !important;
+}
+
+.nav-link.active {
+  color: var(--accent-color) !important;
+  font-weight: 700;
+  border-bottom: 3px solid var(--accent-color);
+  border-radius: 0;
+}
